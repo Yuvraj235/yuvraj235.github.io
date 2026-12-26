@@ -73,8 +73,10 @@ dialog h2{font-size:clamp(2rem,5vw,2.9rem);letter-spacing:-.045em;line-height:1.
 dialog ul{margin-top:18px;display:grid;gap:12px}dialog ul:not(.two) li{padding-left:18px;position:relative}dialog ul:not(.two) li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--amber)}dialog .two b{display:block;color:var(--ink)}
 dialog .pill{margin-top:22px}.x{position:absolute;right:20px;top:16px;font-size:2rem;width:44px;height:44px;line-height:1}
 .nums{display:flex;gap:34px;margin:22px 0 10px}.nums p{margin:0!important}.nums b{display:block;font-size:2.3rem;letter-spacing:-.04em;color:var(--amber);line-height:1.1}.mail{font-size:1.35rem;font-weight:600;margin-top:24px!important;overflow-wrap:anywhere}
+.cv{display:none}
 @media(max-width:900px){
- nav{display:none}#cord{right:112px;height:124px}.tl{top:78px}
+ .cv{display:inline-block;background:var(--amber);color:#1a1206;border-radius:99px;padding:9px 16px;font-size:.88rem;font-weight:700;text-decoration:none}.right{gap:12px}
+ nav{display:none}#cord{right:14px;height:138px;top:64px;transform:translateY(-230px)}#cord .line{height:40px}#cord .knob{top:38px}#cord .tag{top:62px}.tl{top:78px}
  #stars{display:none}#fields{position:absolute;left:var(--g);top:21vh;display:grid;gap:min(2.1vh,16px)}#fields li{position:relative;left:6px;top:0;padding:0 0 0 24px}#fields li::before{top:9px}#fields p br{display:none}#fields p{font-size:.88rem}
  .br{bottom:calc(var(--g) + 66px)}.name .bl{bottom:calc(var(--g) + 66px)}#hint{left:var(--g);transform:none;animation:none}
  [data-beat] .bl{max-width:62vw}[data-beat] .bl br{display:none}.name .bl br{display:inline!important}[data-beat] .bl{bottom:calc(var(--g) + 66px)!important;max-width:none!important}[data-beat=room] .bl{bottom:var(--g)!important}
@@ -85,3 +87,4 @@ dialog .pill{margin-top:22px}.x{position:absolute;right:20px;top:16px;font-size:
 .nogl #journey{height:auto!important}.nogl #stage{position:relative;background:radial-gradient(circle at 50% 120%,#1c2c66,#050816 60%)}.nogl #loader,.nogl #hint,.nogl #skiproom{display:none}.nogl .name{opacity:1;visibility:visible}.nogl #title{opacity:1}
 .nogl #panels{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:50px;padding:60px var(--g)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:374px){.br{display:none}}
